@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contratos - Embracon</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📄</text></svg>">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.8;
+            margin: 0;
+            padding: 30px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 50px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            border-radius: 15px;
+            border: 2px solid #e0e0e0;
+            text-align: center;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 3px solid #2c3e50;
+            padding-bottom: 25px;
+        }
+
+        .logo {
+            margin-bottom: 30px;
+        }
+
+        .logo img {
+            max-width: 250px;
+            height: auto;
+            border: 2px solid #2c3e50;
+            padding: 10px;
+            background: white;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            border-radius: 8px;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 32px;
+            font-weight: 700;
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            font-size: 20px;
+            font-weight: 400;
+            color: #7f8c8d;
+            margin-bottom: 40px;
+        }
+
+        .success-message {
+            background: #d4edda;
+            border: 1px solid #c3e6cb;
+            color: #155724;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            font-size: 18px;
+        }
+
+        .download-info {
+            background: #d1ecf1;
+            border: 1px solid #bee5eb;
+            color: #0c5460;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 30px;
+            background: #2c3e50;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 500;
+            font-size: 16px;
+            margin: 10px;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #34495e;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .btn-primary {
+            background: #3498db;
+        }
+
+        .btn-primary:hover {
+            background: #2980b9;
+        }
+
+        .btn-success {
+            background: #27ae60;
+        }
+
+        .btn-success:hover {
+            background: #229954;
+        }
+
+        .contract-actions {
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 2px solid #e9ecef;
+        }
+
+        .file-list {
+            text-align: left;
+            margin: 30px 0;
+        }
+
+        .file-item {
+            background: #f8f9fa;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border: 1px solid #e9ecef;
+        }
+
+        .file-name {
+            font-weight: 500;
+            color: #2c3e50;
+        }
+
+        .file-date {
+            color: #7f8c8d;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">
+                <img src="011.jpeg" alt="Logo Embracon">
+            </div>
+            <h1>EMBRACON</h1>
+            <h2>Administradora de Consórcios</h2>
+        </div>
+
+        <div class="success-message">
+            ✅ <strong>Contrato gerado com sucesso!</strong>
+            <p>Seu documento foi salvo na pasta de downloads.</p>
+        </div>
+
+        <div class="download-info">
+            📁 <strong>Arquivo salvo como:</strong> Contrato_Cessao_Embracon.pdf<br>
+            📂 <strong>Pasta:</strong> Downloads
+        </div>
+
+        <div class="contract-actions">
+            <h3>Próximas Ações</h3>
+            <p>O que você gostaria de fazer agora?</p>
+            
+            <div style="margin: 30px 0;">
+                <a href="contrato-cessao.html" class="btn btn-primary">📝 Criar Novo Contrato</a>
+                <button onclick="abrirPastaDownloads()" class="btn btn-success">📂 Abrir Pasta de Downloads</button>
+            </div>
+        </div>
+
+        <div class="file-list">
+            <h4>📋 Contratos Recentes</h4>
+            <div class="file-item">
+                <div class="file-name">Contrato_Cessao_Embracon.pdf</div>
+                <div class="file-date">Gerado agora há pouco</div>
+            </div>
+            <div class="file-item">
+                <div class="file-name">Contrato_Exemplo_2024.pdf</div>
+                <div class="file-date">03/02/2024 - 14:30</div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function abrirPastaDownloads() {
+            // Tenta abrir a pasta de downloads (funciona na maioria dos navegadores modernos)
+            try {
+                window.open('file:///C:/Users/' + (navigator.userAgent.includes('Windows') ? '%USERPROFILE%' : '') + '/Downloads', '_blank');
+            } catch (e) {
+                alert('Não foi possível abrir a pasta de downloads automaticamente. Por favor, abra manualmente a pasta Downloads do seu computador.');
+            }
+        }
+
+        // Obter nome do cliente da URL
+        function obterNomeCliente() {
+            const urlParams = new URLSearchParams(window.location.search);
+            return urlParams.get('cliente') || 'Cliente';
+        }
+
+        // Atualizar informações com nome do cliente
+        function atualizarInformacoesCliente() {
+            const nomeCliente = obterNomeCliente();
+            
+            // Atualizar mensagem de sucesso
+            const successMessage = document.querySelector('.success-message');
+            if (successMessage) {
+                successMessage.innerHTML = `
+                    ✅ <strong>Contrato gerado com sucesso!</strong>
+                    <p>Contrato de <strong>${nomeCliente}</strong> salvo na pasta de downloads.</p>
+                `;
+            }
+            
+            // Atualizar nome do arquivo
+            const fileName = document.querySelector('.file-name');
+            if (fileName) {
+                fileName.textContent = `Contrato_Cessao_${nomeCliente.replace(/[^a-zA-Z0-9]/g, '_')}.pdf`;
+            }
+        }
+
+        // Mensagem de boas-vindas
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('Página de contratos Embracon carregada com sucesso!');
+            
+            // Atualizar informações com nome do cliente
+            atualizarInformacoesCliente();
+            
+            // Verifica se veio da geração de contrato
+            if (document.referrer.includes('contrato-cessao')) {
+                console.log('Redirecionamento após geração de PDF detectado');
+            }
+        });
+    </script>
+</body>
+</html>
